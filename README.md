@@ -1,20 +1,31 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# LP Industry Reps
 
-# Run and deploy your AI Studio app
+Website for a manufacturers’ representative firm serving the propane and gas industry.
 
-This contains everything you need to run your app locally.
+<p align="center"><img src="docs/screenshot.png" width="760" alt="Home page of LP Industry Reps"></p>
 
-View your app in AI Studio: https://ai.studio/apps/drive/1PIN7rcqmWQJektFv0MyytQVCbP2XcLaA
+## Run it
 
-## Run Locally
+You need Node.js 18 or newer.
 
-**Prerequisites:**  Node.js
+```bash
+git clone https://github.com/grey-chair-dev/LP-industry-reps.git
+cd LP-industry-reps
+npm install
+npm run dev
+```
 
+Open <http://localhost:3000>.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+`npm run build` writes the static site to `dist/`, and `npm run preview` serves that build.
+
+## What is in it
+
+Pages: home, distributors, manufacturers, equipment and brands, about, contact.
+
+Built with React, TypeScript and Vite.
+
+## Before you publish
+
+- **Forms do not send anything.** Submitting only updates the page. Connect them to a form service or a server first.
+- Page addresses use `#/…` (hash routing).
